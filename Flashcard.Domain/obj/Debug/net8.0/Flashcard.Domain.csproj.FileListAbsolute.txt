@@ -1,0 +1,13 @@
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/bin/Debug/net8.0/Flashcard.Domain.deps.json
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/bin/Debug/net8.0/Flashcard.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/bin/Debug/net8.0/Flashcard.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.csproj.AssemblyReference.cache
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.AssemblyInfoInputs.cache
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.AssemblyInfo.cs
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.csproj.CoreCompileInputs.cache
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.sourcelink.json
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/refint/Flashcard.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/Flashcard.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/FlashcardBot/Flashcard.Domain/obj/Debug/net8.0/ref/Flashcard.Domain.dll
